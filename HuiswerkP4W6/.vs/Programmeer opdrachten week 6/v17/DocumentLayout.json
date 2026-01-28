@@ -1,0 +1,150 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\karst\\OneDrive - NHL Stenden\\HBO-ICT\\Leerjaar2\\Overig\\HW C# J1\\HuiswerkP4W6\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{CAABB8E2-4241-42EB-869E-FE49FAEE9B7C}|Programmeer opdrachten week 6\\Programmeer opdrachten week 6.csproj|c:\\users\\karst\\onedrive - nhl stenden\\hbo-ict\\leerjaar2\\overig\\hw c# j1\\huiswerkp4w6\\programmeer opdrachten week 6\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CAABB8E2-4241-42EB-869E-FE49FAEE9B7C}|Programmeer opdrachten week 6\\Programmeer opdrachten week 6.csproj|solutionrelative:programmeer opdrachten week 6\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CAABB8E2-4241-42EB-869E-FE49FAEE9B7C}|Programmeer opdrachten week 6\\Programmeer opdrachten week 6.csproj|c:\\users\\karst\\onedrive - nhl stenden\\hbo-ict\\leerjaar2\\overig\\hw c# j1\\huiswerkp4w6\\programmeer opdrachten week 6\\vluchtrecord.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CAABB8E2-4241-42EB-869E-FE49FAEE9B7C}|Programmeer opdrachten week 6\\Programmeer opdrachten week 6.csproj|solutionrelative:programmeer opdrachten week 6\\vluchtrecord.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CAABB8E2-4241-42EB-869E-FE49FAEE9B7C}|Programmeer opdrachten week 6\\Programmeer opdrachten week 6.csproj|c:\\users\\karst\\onedrive - nhl stenden\\hbo-ict\\leerjaar2\\overig\\hw c# j1\\huiswerkp4w6\\programmeer opdrachten week 6\\programmeer opdrachten week 6.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{CAABB8E2-4241-42EB-869E-FE49FAEE9B7C}|Programmeer opdrachten week 6\\Programmeer opdrachten week 6.csproj|solutionrelative:programmeer opdrachten week 6\\programmeer opdrachten week 6.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CAABB8E2-4241-42EB-869E-FE49FAEE9B7C}|Programmeer opdrachten week 6\\Programmeer opdrachten week 6.csproj|c:\\users\\karst\\onedrive - nhl stenden\\hbo-ict\\leerjaar2\\overig\\hw c# j1\\huiswerkp4w6\\programmeer opdrachten week 6\\uitvoerder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CAABB8E2-4241-42EB-869E-FE49FAEE9B7C}|Programmeer opdrachten week 6\\Programmeer opdrachten week 6.csproj|solutionrelative:programmeer opdrachten week 6\\uitvoerder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CAABB8E2-4241-42EB-869E-FE49FAEE9B7C}|Programmeer opdrachten week 6\\Programmeer opdrachten week 6.csproj|c:\\users\\karst\\onedrive - nhl stenden\\hbo-ict\\leerjaar2\\overig\\hw c# j1\\huiswerkp4w6\\programmeer opdrachten week 6\\maatschappij.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CAABB8E2-4241-42EB-869E-FE49FAEE9B7C}|Programmeer opdrachten week 6\\Programmeer opdrachten week 6.csproj|solutionrelative:programmeer opdrachten week 6\\maatschappij.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CAABB8E2-4241-42EB-869E-FE49FAEE9B7C}|Programmeer opdrachten week 6\\Programmeer opdrachten week 6.csproj|c:\\users\\karst\\onedrive - nhl stenden\\hbo-ict\\leerjaar2\\overig\\hw c# j1\\huiswerkp4w6\\programmeer opdrachten week 6\\vlucht.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CAABB8E2-4241-42EB-869E-FE49FAEE9B7C}|Programmeer opdrachten week 6\\Programmeer opdrachten week 6.csproj|solutionrelative:programmeer opdrachten week 6\\vlucht.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CAABB8E2-4241-42EB-869E-FE49FAEE9B7C}|Programmeer opdrachten week 6\\Programmeer opdrachten week 6.csproj|c:\\users\\karst\\onedrive - nhl stenden\\hbo-ict\\leerjaar2\\overig\\hw c# j1\\huiswerkp4w6\\programmeer opdrachten week 6\\vliegtuig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CAABB8E2-4241-42EB-869E-FE49FAEE9B7C}|Programmeer opdrachten week 6\\Programmeer opdrachten week 6.csproj|solutionrelative:programmeer opdrachten week 6\\vliegtuig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CAABB8E2-4241-42EB-869E-FE49FAEE9B7C}|Programmeer opdrachten week 6\\Programmeer opdrachten week 6.csproj|c:\\users\\karst\\onedrive - nhl stenden\\hbo-ict\\leerjaar2\\overig\\hw c# j1\\huiswerkp4w6\\programmeer opdrachten week 6\\bestemming.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CAABB8E2-4241-42EB-869E-FE49FAEE9B7C}|Programmeer opdrachten week 6\\Programmeer opdrachten week 6.csproj|solutionrelative:programmeer opdrachten week 6\\bestemming.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 7,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "VluchtRecord.cs",
+              "DocumentMoniker": "C:\\Users\\karst\\OneDrive - NHL Stenden\\HBO-ICT\\Leerjaar2\\Overig\\HW C# J1\\HuiswerkP4W6\\Programmeer opdrachten week 6\\VluchtRecord.cs",
+              "RelativeDocumentMoniker": "Programmeer opdrachten week 6\\VluchtRecord.cs",
+              "ToolTip": "C:\\Users\\karst\\OneDrive - NHL Stenden\\HBO-ICT\\Leerjaar2\\Overig\\HW C# J1\\HuiswerkP4W6\\Programmeer opdrachten week 6\\VluchtRecord.cs",
+              "RelativeToolTip": "Programmeer opdrachten week 6\\VluchtRecord.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-20T12:58:28.355Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Vlucht.cs",
+              "DocumentMoniker": "C:\\Users\\karst\\OneDrive - NHL Stenden\\HBO-ICT\\Leerjaar2\\Overig\\HW C# J1\\HuiswerkP4W6\\Programmeer opdrachten week 6\\Vlucht.cs",
+              "RelativeDocumentMoniker": "Programmeer opdrachten week 6\\Vlucht.cs",
+              "ToolTip": "C:\\Users\\karst\\OneDrive - NHL Stenden\\HBO-ICT\\Leerjaar2\\Overig\\HW C# J1\\HuiswerkP4W6\\Programmeer opdrachten week 6\\Vlucht.cs",
+              "RelativeToolTip": "Programmeer opdrachten week 6\\Vlucht.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAA1wBoAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-20T12:57:37.806Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Uitvoerder.cs",
+              "DocumentMoniker": "C:\\Users\\karst\\OneDrive - NHL Stenden\\HBO-ICT\\Leerjaar2\\Overig\\HW C# J1\\HuiswerkP4W6\\Programmeer opdrachten week 6\\Uitvoerder.cs",
+              "RelativeDocumentMoniker": "Programmeer opdrachten week 6\\Uitvoerder.cs",
+              "ToolTip": "C:\\Users\\karst\\OneDrive - NHL Stenden\\HBO-ICT\\Leerjaar2\\Overig\\HW C# J1\\HuiswerkP4W6\\Programmeer opdrachten week 6\\Uitvoerder.cs",
+              "RelativeToolTip": "Programmeer opdrachten week 6\\Uitvoerder.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-20T12:57:03.184Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Maatschappij.cs",
+              "DocumentMoniker": "C:\\Users\\karst\\OneDrive - NHL Stenden\\HBO-ICT\\Leerjaar2\\Overig\\HW C# J1\\HuiswerkP4W6\\Programmeer opdrachten week 6\\Maatschappij.cs",
+              "RelativeDocumentMoniker": "Programmeer opdrachten week 6\\Maatschappij.cs",
+              "ToolTip": "C:\\Users\\karst\\OneDrive - NHL Stenden\\HBO-ICT\\Leerjaar2\\Overig\\HW C# J1\\HuiswerkP4W6\\Programmeer opdrachten week 6\\Maatschappij.cs",
+              "RelativeToolTip": "Programmeer opdrachten week 6\\Maatschappij.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-20T12:56:23.524Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Bestemming.cs",
+              "DocumentMoniker": "C:\\Users\\karst\\OneDrive - NHL Stenden\\HBO-ICT\\Leerjaar2\\Overig\\HW C# J1\\HuiswerkP4W6\\Programmeer opdrachten week 6\\Bestemming.cs",
+              "RelativeDocumentMoniker": "Programmeer opdrachten week 6\\Bestemming.cs",
+              "ToolTip": "C:\\Users\\karst\\OneDrive - NHL Stenden\\HBO-ICT\\Leerjaar2\\Overig\\HW C# J1\\HuiswerkP4W6\\Programmeer opdrachten week 6\\Bestemming.cs",
+              "RelativeToolTip": "Programmeer opdrachten week 6\\Bestemming.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-20T12:55:09.663Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Vliegtuig.cs",
+              "DocumentMoniker": "C:\\Users\\karst\\OneDrive - NHL Stenden\\HBO-ICT\\Leerjaar2\\Overig\\HW C# J1\\HuiswerkP4W6\\Programmeer opdrachten week 6\\Vliegtuig.cs",
+              "RelativeDocumentMoniker": "Programmeer opdrachten week 6\\Vliegtuig.cs",
+              "ToolTip": "C:\\Users\\karst\\OneDrive - NHL Stenden\\HBO-ICT\\Leerjaar2\\Overig\\HW C# J1\\HuiswerkP4W6\\Programmeer opdrachten week 6\\Vliegtuig.cs",
+              "RelativeToolTip": "Programmeer opdrachten week 6\\Vliegtuig.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-20T12:53:32.599Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Programmeer opdrachten week 6.csproj",
+              "DocumentMoniker": "C:\\Users\\karst\\OneDrive - NHL Stenden\\HBO-ICT\\Leerjaar2\\Overig\\HW C# J1\\HuiswerkP4W6\\Programmeer opdrachten week 6\\Programmeer opdrachten week 6.csproj",
+              "RelativeDocumentMoniker": "Programmeer opdrachten week 6\\Programmeer opdrachten week 6.csproj",
+              "ToolTip": "C:\\Users\\karst\\OneDrive - NHL Stenden\\HBO-ICT\\Leerjaar2\\Overig\\HW C# J1\\HuiswerkP4W6\\Programmeer opdrachten week 6\\Programmeer opdrachten week 6.csproj",
+              "RelativeToolTip": "Programmeer opdrachten week 6\\Programmeer opdrachten week 6.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-09-20T12:51:54.973Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\karst\\OneDrive - NHL Stenden\\HBO-ICT\\Leerjaar2\\Overig\\HW C# J1\\HuiswerkP4W6\\Programmeer opdrachten week 6\\Program.cs",
+              "RelativeDocumentMoniker": "Programmeer opdrachten week 6\\Program.cs",
+              "ToolTip": "C:\\Users\\karst\\OneDrive - NHL Stenden\\HBO-ICT\\Leerjaar2\\Overig\\HW C# J1\\HuiswerkP4W6\\Programmeer opdrachten week 6\\Program.cs",
+              "RelativeToolTip": "Programmeer opdrachten week 6\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-01T09:12:47.96Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+C:\Users\karst\OneDrive - NHL Stenden\HBO-ICT\Leerjaar1\P4\HuiswerkProgrammeren\HuiswerkP4W2\HuiswerkP4W2\bin\Debug\net8.0\HuiswerkP4W2.exe
+C:\Users\karst\OneDrive - NHL Stenden\HBO-ICT\Leerjaar1\P4\HuiswerkProgrammeren\HuiswerkP4W2\HuiswerkP4W2\bin\Debug\net8.0\HuiswerkP4W2.deps.json
+C:\Users\karst\OneDrive - NHL Stenden\HBO-ICT\Leerjaar1\P4\HuiswerkProgrammeren\HuiswerkP4W2\HuiswerkP4W2\bin\Debug\net8.0\HuiswerkP4W2.runtimeconfig.json
+C:\Users\karst\OneDrive - NHL Stenden\HBO-ICT\Leerjaar1\P4\HuiswerkProgrammeren\HuiswerkP4W2\HuiswerkP4W2\bin\Debug\net8.0\HuiswerkP4W2.dll
+C:\Users\karst\OneDrive - NHL Stenden\HBO-ICT\Leerjaar1\P4\HuiswerkProgrammeren\HuiswerkP4W2\HuiswerkP4W2\bin\Debug\net8.0\HuiswerkP4W2.pdb
+C:\Users\karst\OneDrive - NHL Stenden\HBO-ICT\Leerjaar1\P4\HuiswerkProgrammeren\HuiswerkP4W2\HuiswerkP4W2\obj\Debug\net8.0\HuiswerkP4W2.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\karst\OneDrive - NHL Stenden\HBO-ICT\Leerjaar1\P4\HuiswerkProgrammeren\HuiswerkP4W2\HuiswerkP4W2\obj\Debug\net8.0\HuiswerkP4W2.AssemblyInfoInputs.cache
+C:\Users\karst\OneDrive - NHL Stenden\HBO-ICT\Leerjaar1\P4\HuiswerkProgrammeren\HuiswerkP4W2\HuiswerkP4W2\obj\Debug\net8.0\HuiswerkP4W2.AssemblyInfo.cs
+C:\Users\karst\OneDrive - NHL Stenden\HBO-ICT\Leerjaar1\P4\HuiswerkProgrammeren\HuiswerkP4W2\HuiswerkP4W2\obj\Debug\net8.0\HuiswerkP4W2.csproj.CoreCompileInputs.cache
+C:\Users\karst\OneDrive - NHL Stenden\HBO-ICT\Leerjaar1\P4\HuiswerkProgrammeren\HuiswerkP4W2\HuiswerkP4W2\obj\Debug\net8.0\HuiswerkP4W2.dll
+C:\Users\karst\OneDrive - NHL Stenden\HBO-ICT\Leerjaar1\P4\HuiswerkProgrammeren\HuiswerkP4W2\HuiswerkP4W2\obj\Debug\net8.0\refint\HuiswerkP4W2.dll
+C:\Users\karst\OneDrive - NHL Stenden\HBO-ICT\Leerjaar1\P4\HuiswerkProgrammeren\HuiswerkP4W2\HuiswerkP4W2\obj\Debug\net8.0\HuiswerkP4W2.pdb
+C:\Users\karst\OneDrive - NHL Stenden\HBO-ICT\Leerjaar1\P4\HuiswerkProgrammeren\HuiswerkP4W2\HuiswerkP4W2\obj\Debug\net8.0\HuiswerkP4W2.genruntimeconfig.cache
+C:\Users\karst\OneDrive - NHL Stenden\HBO-ICT\Leerjaar1\P4\HuiswerkProgrammeren\HuiswerkP4W2\HuiswerkP4W2\obj\Debug\net8.0\ref\HuiswerkP4W2.dll
+C:\Users\karst\OneDrive - NHL Stenden\HBO-ICT\Leerjaar2\Overig\HW C# J1\HuiswerkP4W2\HuiswerkP4W2\bin\Debug\net8.0\HuiswerkP4W2.exe
+C:\Users\karst\OneDrive - NHL Stenden\HBO-ICT\Leerjaar2\Overig\HW C# J1\HuiswerkP4W2\HuiswerkP4W2\bin\Debug\net8.0\HuiswerkP4W2.deps.json
+C:\Users\karst\OneDrive - NHL Stenden\HBO-ICT\Leerjaar2\Overig\HW C# J1\HuiswerkP4W2\HuiswerkP4W2\bin\Debug\net8.0\HuiswerkP4W2.runtimeconfig.json
+C:\Users\karst\OneDrive - NHL Stenden\HBO-ICT\Leerjaar2\Overig\HW C# J1\HuiswerkP4W2\HuiswerkP4W2\bin\Debug\net8.0\HuiswerkP4W2.dll
+C:\Users\karst\OneDrive - NHL Stenden\HBO-ICT\Leerjaar2\Overig\HW C# J1\HuiswerkP4W2\HuiswerkP4W2\bin\Debug\net8.0\HuiswerkP4W2.pdb
+C:\Users\karst\OneDrive - NHL Stenden\HBO-ICT\Leerjaar2\Overig\HW C# J1\HuiswerkP4W2\HuiswerkP4W2\obj\Debug\net8.0\HuiswerkP4W2.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\karst\OneDrive - NHL Stenden\HBO-ICT\Leerjaar2\Overig\HW C# J1\HuiswerkP4W2\HuiswerkP4W2\obj\Debug\net8.0\HuiswerkP4W2.AssemblyInfoInputs.cache
+C:\Users\karst\OneDrive - NHL Stenden\HBO-ICT\Leerjaar2\Overig\HW C# J1\HuiswerkP4W2\HuiswerkP4W2\obj\Debug\net8.0\HuiswerkP4W2.AssemblyInfo.cs
+C:\Users\karst\OneDrive - NHL Stenden\HBO-ICT\Leerjaar2\Overig\HW C# J1\HuiswerkP4W2\HuiswerkP4W2\obj\Debug\net8.0\HuiswerkP4W2.csproj.CoreCompileInputs.cache
+C:\Users\karst\OneDrive - NHL Stenden\HBO-ICT\Leerjaar2\Overig\HW C# J1\HuiswerkP4W2\HuiswerkP4W2\obj\Debug\net8.0\HuiswerkP4W2.dll
+C:\Users\karst\OneDrive - NHL Stenden\HBO-ICT\Leerjaar2\Overig\HW C# J1\HuiswerkP4W2\HuiswerkP4W2\obj\Debug\net8.0\refint\HuiswerkP4W2.dll
+C:\Users\karst\OneDrive - NHL Stenden\HBO-ICT\Leerjaar2\Overig\HW C# J1\HuiswerkP4W2\HuiswerkP4W2\obj\Debug\net8.0\HuiswerkP4W2.pdb
+C:\Users\karst\OneDrive - NHL Stenden\HBO-ICT\Leerjaar2\Overig\HW C# J1\HuiswerkP4W2\HuiswerkP4W2\obj\Debug\net8.0\HuiswerkP4W2.genruntimeconfig.cache
+C:\Users\karst\OneDrive - NHL Stenden\HBO-ICT\Leerjaar2\Overig\HW C# J1\HuiswerkP4W2\HuiswerkP4W2\obj\Debug\net8.0\ref\HuiswerkP4W2.dll

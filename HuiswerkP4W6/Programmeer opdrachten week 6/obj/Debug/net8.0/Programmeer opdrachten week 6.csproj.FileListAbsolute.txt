@@ -1,0 +1,28 @@
+C:\Users\joris\source\repos\Programmeer opdrachten week 6\Programmeer opdrachten week 6\bin\Debug\net8.0\Programmeer opdrachten week 6.exe
+C:\Users\joris\source\repos\Programmeer opdrachten week 6\Programmeer opdrachten week 6\bin\Debug\net8.0\Programmeer opdrachten week 6.deps.json
+C:\Users\joris\source\repos\Programmeer opdrachten week 6\Programmeer opdrachten week 6\bin\Debug\net8.0\Programmeer opdrachten week 6.runtimeconfig.json
+C:\Users\joris\source\repos\Programmeer opdrachten week 6\Programmeer opdrachten week 6\bin\Debug\net8.0\Programmeer opdrachten week 6.dll
+C:\Users\joris\source\repos\Programmeer opdrachten week 6\Programmeer opdrachten week 6\bin\Debug\net8.0\Programmeer opdrachten week 6.pdb
+C:\Users\joris\source\repos\Programmeer opdrachten week 6\Programmeer opdrachten week 6\obj\Debug\net8.0\Programmeer opdrachten week 6.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\joris\source\repos\Programmeer opdrachten week 6\Programmeer opdrachten week 6\obj\Debug\net8.0\Programmeer opdrachten week 6.AssemblyInfoInputs.cache
+C:\Users\joris\source\repos\Programmeer opdrachten week 6\Programmeer opdrachten week 6\obj\Debug\net8.0\Programmeer opdrachten week 6.AssemblyInfo.cs
+C:\Users\joris\source\repos\Programmeer opdrachten week 6\Programmeer opdrachten week 6\obj\Debug\net8.0\Programmeer opdrachten week 6.csproj.CoreCompileInputs.cache
+C:\Users\joris\source\repos\Programmeer opdrachten week 6\Programmeer opdrachten week 6\obj\Debug\net8.0\Programmeer opdrachten week 6.dll
+C:\Users\joris\source\repos\Programmeer opdrachten week 6\Programmeer opdrachten week 6\obj\Debug\net8.0\refint\Programmeer opdrachten week 6.dll
+C:\Users\joris\source\repos\Programmeer opdrachten week 6\Programmeer opdrachten week 6\obj\Debug\net8.0\Programmeer opdrachten week 6.pdb
+C:\Users\joris\source\repos\Programmeer opdrachten week 6\Programmeer opdrachten week 6\obj\Debug\net8.0\Programmeer opdrachten week 6.genruntimeconfig.cache
+C:\Users\joris\source\repos\Programmeer opdrachten week 6\Programmeer opdrachten week 6\obj\Debug\net8.0\ref\Programmeer opdrachten week 6.dll
+C:\Users\karst\OneDrive - NHL Stenden\HBO-ICT\Leerjaar2\Overig\HW C# J1\HuiswerkP4W6\Programmeer opdrachten week 6\obj\Debug\net8.0\Programmeer opdrachten week 6.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\karst\OneDrive - NHL Stenden\HBO-ICT\Leerjaar2\Overig\HW C# J1\HuiswerkP4W6\Programmeer opdrachten week 6\obj\Debug\net8.0\Programmeer opdrachten week 6.AssemblyInfoInputs.cache
+C:\Users\karst\OneDrive - NHL Stenden\HBO-ICT\Leerjaar2\Overig\HW C# J1\HuiswerkP4W6\Programmeer opdrachten week 6\obj\Debug\net8.0\Programmeer opdrachten week 6.AssemblyInfo.cs
+C:\Users\karst\OneDrive - NHL Stenden\HBO-ICT\Leerjaar2\Overig\HW C# J1\HuiswerkP4W6\Programmeer opdrachten week 6\obj\Debug\net8.0\Programmeer opdrachten week 6.csproj.CoreCompileInputs.cache
+C:\Users\karst\OneDrive - NHL Stenden\HBO-ICT\Leerjaar2\Overig\HW C# J1\HuiswerkP4W6\Programmeer opdrachten week 6\obj\Debug\net8.0\Programmeer opdrachten week 6.dll
+C:\Users\karst\OneDrive - NHL Stenden\HBO-ICT\Leerjaar2\Overig\HW C# J1\HuiswerkP4W6\Programmeer opdrachten week 6\obj\Debug\net8.0\refint\Programmeer opdrachten week 6.dll
+C:\Users\karst\OneDrive - NHL Stenden\HBO-ICT\Leerjaar2\Overig\HW C# J1\HuiswerkP4W6\Programmeer opdrachten week 6\obj\Debug\net8.0\Programmeer opdrachten week 6.pdb
+C:\Users\karst\OneDrive - NHL Stenden\HBO-ICT\Leerjaar2\Overig\HW C# J1\HuiswerkP4W6\Programmeer opdrachten week 6\bin\Debug\net8.0\Programmeer opdrachten week 6.exe
+C:\Users\karst\OneDrive - NHL Stenden\HBO-ICT\Leerjaar2\Overig\HW C# J1\HuiswerkP4W6\Programmeer opdrachten week 6\bin\Debug\net8.0\Programmeer opdrachten week 6.deps.json
+C:\Users\karst\OneDrive - NHL Stenden\HBO-ICT\Leerjaar2\Overig\HW C# J1\HuiswerkP4W6\Programmeer opdrachten week 6\bin\Debug\net8.0\Programmeer opdrachten week 6.runtimeconfig.json
+C:\Users\karst\OneDrive - NHL Stenden\HBO-ICT\Leerjaar2\Overig\HW C# J1\HuiswerkP4W6\Programmeer opdrachten week 6\bin\Debug\net8.0\Programmeer opdrachten week 6.dll
+C:\Users\karst\OneDrive - NHL Stenden\HBO-ICT\Leerjaar2\Overig\HW C# J1\HuiswerkP4W6\Programmeer opdrachten week 6\bin\Debug\net8.0\Programmeer opdrachten week 6.pdb
+C:\Users\karst\OneDrive - NHL Stenden\HBO-ICT\Leerjaar2\Overig\HW C# J1\HuiswerkP4W6\Programmeer opdrachten week 6\obj\Debug\net8.0\Programmeer opdrachten week 6.genruntimeconfig.cache
+C:\Users\karst\OneDrive - NHL Stenden\HBO-ICT\Leerjaar2\Overig\HW C# J1\HuiswerkP4W6\Programmeer opdrachten week 6\obj\Debug\net8.0\ref\Programmeer opdrachten week 6.dll
